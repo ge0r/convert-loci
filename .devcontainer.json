@@ -1,0 +1,10 @@
+{
+  "image": "python:3.12.12-alpine3.23",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
